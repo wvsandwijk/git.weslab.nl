@@ -1,5 +1,7 @@
 # WhatATheme
 markdown: kramdown
+kramdown:
+  input: GFM
 
 # URL of the Site
 url:
